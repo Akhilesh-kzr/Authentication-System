@@ -1,0 +1,23 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "akhil",
+      "email": "akhil@gmail.com",
+      "password": "123456"
+    },
+    {
+      "username": "Akhilesh",
+      "email": "akhilesh@123",
+      "password": "12345",
+      "id": "zW6qFFfWVO0"
+    },
+    {
+      "username": "akhilesh",
+      "email": "akhilesh@123",
+      "password": "12345",
+      "id": "6xFRdowDaQA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
